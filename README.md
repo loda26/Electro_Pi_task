@@ -98,17 +98,6 @@ App runs at `http://localhost:5173`. API calls proxy to `http://localhost:5000`.
 
 ---
 
-## Default Admin Account
-
-```
-Email:    admin@foodapp.com
-Password: admin123
-```
-
 > Create this account via the `/api/auth/register` endpoint and manually set `role: "admin"` in MongoDB.
 
 ---
-
-## License
-
-MIT
